@@ -1963,6 +1963,39 @@ body.ed-on [contenteditable]:empty::before{content:"（空白，點這裡輸入�
 @media print{#ed-root{display:none!important}body.ed-on [contenteditable]{outline:none!important}}
 
 </style>
+<style id="paper-rules-css">
+/* @頁 paper-rules 粉彩紙剪貼規範 */
+.pr-layout{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:calc(48 * var(--u));align-items:stretch}
+.pr-styles{display:grid;grid-template-columns:1fr 1fr;gap:calc(24 * var(--u));min-height:0}
+.pr-card{margin:0;display:flex;flex-direction:column;gap:calc(14 * var(--u));padding:calc(24 * var(--u));background:var(--coral-pale);border-radius:calc(20 * var(--u));min-height:0}
+.pr-card svg{flex:1;min-height:0;width:100%;height:auto}
+.pr-card strong{display:flex;align-items:center;gap:calc(12 * var(--u));font-size:calc(38 * var(--u));font-weight:800;color:var(--ink)}
+.pr-card p{margin-top:calc(6 * var(--u));font-size:calc(24 * var(--u));line-height:1.42;color:var(--ink-soft)}
+.pr-tag{display:inline-grid;place-items:center;width:calc(48 * var(--u));height:calc(48 * var(--u));border-radius:50%;background:var(--coral);color:#fff;font-size:calc(28 * var(--u));font-weight:900}
+.pr-body{fill:#cfe8c4;stroke:var(--ink);stroke-width:4;stroke-linejoin:round}
+.pr-teeth{fill:none;stroke:var(--ink);stroke-width:3;stroke-linejoin:round}
+.pr-win{fill:#fff6c9;stroke:var(--ink);stroke-width:3;stroke-linejoin:round}
+.pr-eye{fill:none;stroke:var(--ink);stroke-width:5;stroke-linecap:round}
+.pr-c1{fill:var(--coral);stroke:var(--ink);stroke-width:3;stroke-linejoin:round}
+.pr-c2{fill:#ffd45c;stroke:var(--ink);stroke-width:3}
+.pr-c3{fill:var(--blue);stroke:var(--ink);stroke-width:3;stroke-linejoin:round}
+.pr-white{fill:#fff;stroke:var(--ink);stroke-width:3}
+.pr-pupil{fill:var(--ink)}
+.pr-brow{stroke:var(--ink);stroke-width:7;stroke-linecap:round}
+.pr-rules{list-style:none;margin:0;padding:0;display:grid;grid-template-rows:repeat(6,minmax(0,1fr));min-height:0}
+.pr-rules li{display:grid;grid-template-columns:calc(72 * var(--u)) minmax(0,1fr);align-items:center;gap:calc(16 * var(--u));border-top:1.5px solid var(--paper-2)}
+.pr-rules li:first-child{border-top:0}
+.pr-rules strong{font-size:calc(32 * var(--u));font-weight:800;line-height:1.25;color:var(--ink)}
+.pr-rules p{margin-top:calc(4 * var(--u));font-size:calc(23 * var(--u));line-height:1.4;color:var(--ink-soft)}
+.pr-no{font-size:calc(42 * var(--u));font-weight:900;line-height:1;color:var(--coral)}
+.pr-rules li.is-key strong{background:linear-gradient(transparent 55%,var(--coral-soft) 55%)}
+@media (max-width:899px){.pr-layout{grid-template-columns:1fr}.pr-styles{grid-template-columns:1fr 1fr}.pr-rules li{padding:10px 0}}
+</style>
+<style id="head-anim-css">
+/* @頁 head-anim 恐龍頭怎麼黏動畫 */
+.ha-stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+.ha-video{max-width:100%;max-height:100%;aspect-ratio:16/9;border-radius:calc(20 * var(--u));background:#fff8ec;box-shadow:var(--shadow-card)}
+</style>
 </head>
 <body>
 <!-- @共用 頁首與選單（選單內容與右側圓點由程式依各頁的 aria-label 自動產生，不用手寫） -->
@@ -2125,6 +2158,16 @@ body.ed-on [contenteditable]:empty::before{content:"（空白，點這裡輸入�
 </section>
 
 <!-- @頁 steps 作品步驟簡覽 -->
+<section class="pg blue" id="head-anim" aria-label="恐龍頭怎麼黏">
+  <div class="pg-inner ha-in">
+    <header class="sec-head">
+      <h2 class="h2">恐龍頭怎麼黏</h2>
+    </header>
+    <div class="ha-stage" data-noflip>
+      <video class="ha-video" controls preload="metadata" playsinline src="影片_黏恐龍頭.mp4"></video>
+    </div>
+  </div>
+</section>
 <section class="pg blue" id="steps" aria-label="作品步驟簡覽">
   <div class="pg-inner st-in">
     <header class="sec-head">
@@ -2898,6 +2941,45 @@ body.ed-on [contenteditable]:empty::before{content:"（空白，點這裡輸入�
 </section>
 
 <!-- @頁 add-more 畫完了？還可以再加什麼 -->
+<section class="pg coral" id="paper-rules" aria-label="粉彩紙剪貼：兩款選一">
+  <div class="pg-inner pr-in">
+    <header class="sec-head">
+      <h2 class="h2">水彩乾了，用粉彩紙剪貼：兩款選一</h2>
+    </header>
+    <div class="pr-layout">
+      <div class="pr-styles">
+        <figure class="pr-card">
+          <svg viewBox="0 0 250 290" aria-hidden="true"><path class="pr-body" d="M96 160 H214 a10 10 0 0 1 10 10 V272 H86 V170 a10 10 0 0 1 10-10Z"/>
+<path class="pr-body" d="M78 62 Q78 40 104 40 H186 Q214 40 214 70 V160 H110 L110 140 H40 Q28 140 28 128 V104 Q28 92 40 92 H78Z"/>
+<path class="pr-teeth" d="M40 140 l8-12 8 12 8-12 8 12 8-12 8 12 8-12 8 12"/>
+<path class="pr-win" d="M130 200 l14 22 h-28Z M170 200 l14 22 h-28Z M150 236 l14 22 h-28Z"/><path class="pr-eye" d="M150 78 a14 14 0 0 0 28 0"/>
+<circle class="pr-c1" cx="196" cy="186" r="15"/><circle class="pr-c2" cx="106" cy="248" r="13"/><circle class="pr-c1" cx="200" cy="246" r="11"/>
+<circle class="pr-c2" cx="118" cy="62" r="13"/><circle class="pr-c1" cx="192" cy="116" r="12"/><circle class="pr-c2" cx="150" cy="124" r="9"/></svg>
+          <figcaption><strong><span class="pr-tag">A</span>花紋款</strong><p>選一種形狀重複貼，有大有小：斑點、閃電、愛心、鱗片</p></figcaption>
+        </figure>
+        <figure class="pr-card">
+          <svg viewBox="0 0 250 290" aria-hidden="true"><path class="pr-body" d="M96 160 H214 a10 10 0 0 1 10 10 V272 H86 V170 a10 10 0 0 1 10-10Z"/>
+<path class="pr-body" d="M78 62 Q78 40 104 40 H186 Q214 40 214 70 V160 H110 L110 140 H40 Q28 140 28 128 V104 Q28 92 40 92 H78Z"/>
+<path class="pr-teeth" d="M40 140 l8-12 8 12 8-12 8 12 8-12 8 12 8-12 8 12"/>
+<path class="pr-win" d="M130 200 l14 22 h-28Z M170 200 l14 22 h-28Z M150 236 l14 22 h-28Z"/>
+<path class="pr-c1" d="M112 44 L150 0 L184 42Z"/><circle class="pr-c2" cx="150" cy="4" r="9"/>
+<path class="pr-c3" d="M106 152 H222 V176 H106Z M178 176 h22 l6 44 h-22Z"/>
+<circle class="pr-white" cx="166" cy="84" r="20"/><circle class="pr-pupil" cx="160" cy="88" r="8"/>
+<path class="pr-brow" d="M144 56 L188 62"/></svg>
+          <figcaption><strong><span class="pr-tag">B</span>裝扮款</strong><p>一個大配件（帽子、領巾、皇冠）＋一張有表情的臉</p></figcaption>
+        </figure>
+      </div>
+      <ol class="pr-rules">
+        <li><span class="pr-no num">01</span><div><strong>每片最短邊 3 公分以上</strong><p>大約一根大拇指長</p></div></li>
+        <li><span class="pr-no num">02</span><div><strong>只貼 3～6 片</strong><p>少而大，不要碎成一堆小點</p></div></li>
+        <li><span class="pr-no num">03</span><div><strong>粉彩紙最多 2 色</strong><p>和水彩底色對比：深底配淺紙，淺底配深紙</p></div></li>
+        <li class="is-key"><span class="pr-no num">04</span><div><strong>三角窗不能蓋住</strong><p>紙邊離窗口留 3mm，光才透得出來</p></div></li>
+        <li><span class="pr-no num">05</span><div><strong>四個角都黏平</strong><p>雙面膠貼到角落，不能翹起來</p></div></li>
+        <li><span class="pr-no num">06</span><div><strong>站到教室後面看</strong><p>看得出你貼的是什麼，才算完成</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
 <section class="pg coral" id="add-more" aria-label="畫完了？還可以再加什麼">
   <div class="pg-inner am-in">
     <header class="sec-head">
